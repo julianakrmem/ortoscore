@@ -114,7 +114,11 @@ function About({ score }: { score: Score }) {
   return (
     <section className="mt-10 border-t border-line pt-6">
       <h2 className="font-display text-xl font-semibold">Sobre este escore</h2>
-      <dl className="mt-3 grid gap-5 text-[15px] leading-relaxed sm:grid-cols-2">
+      <div className="mt-3 rounded-2xl border border-accent/25 bg-accent-soft px-4 py-3">
+        <p className="text-[11px] font-bold tracking-wider text-accent uppercase">Base científica</p>
+        <p className="mt-1 text-[15px] leading-relaxed">{score.evidence}</p>
+      </div>
+      <dl className="mt-5 grid gap-5 text-[15px] leading-relaxed sm:grid-cols-2">
         <div>
           <dt className="font-semibold">Quando usar</dt>
           <dd className="mt-1 text-muted">
