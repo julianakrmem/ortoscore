@@ -12,6 +12,8 @@ export const salterHarris: Score = {
   purpose: 'Classifica fraturas que envolvem a placa de crescimento (fise) e estima o risco de distúrbio de crescimento.',
   applicability: ['Crianças e adolescentes com fise aberta.'],
   limitations: ['O tipo V costuma ser diagnosticado apenas retrospectivamente, quando surge o distúrbio de crescimento.'],
+  evidence:
+    'Classificação de Salter e Harris (J Bone Joint Surg Am 1963), a partir de 99 lesões da fise: descreve o traço da fratura em relação à placa de crescimento. Os tipos I e II são os mais comuns e de melhor prognóstico; III, IV e V têm mais risco de parada do crescimento.',
   references: [
     'Salter RB, Harris WR. Injuries involving the epiphyseal plate. J Bone Joint Surg Am. 1963;45(3):587-622.',
   ],
@@ -91,6 +93,8 @@ export const garden: Score = {
   limitations: [
     'Concordância interobservador baixa entre os quatro tipos; na prática, muitos serviços usam só "sem desvio (I–II)" × "com desvio (III–IV)".',
   ],
+  evidence:
+    'Classificação de Garden (1961) para a fratura do colo do fêmur, pelo grau de desvio na radiografia em anteroposterior. Na prática, o que decide a conduta é a divisão em fratura sem desvio (I e II) e com desvio (III e IV), porque a concordância entre os quatro tipos é apenas moderada.',
   references: [
     'Garden RS. Low-angle fixation in fractures of the femoral neck. J Bone Joint Surg Br. 1961;43(4):647-63.',
   ],
@@ -159,11 +163,15 @@ export const kocher: Score = {
   applicability: ['Criança com quadril doloroso e irritável, sem trauma.'],
   limitations: [
     'O estudo de validação (2004) encontrou probabilidades menores que o original.',
-    'PCR > 2 mg/dL é um preditor adicional útil (Caird, 2006).',
+    'PCR > 2 mg/dL (20 mg/L) é o preditor isolado mais forte (Caird, 2006): com 2 critérios e PCR alta, trate como alta suspeita.',
+    'Infecções por Kingella kingae, comuns abaixo de 4 anos, podem cursar com febre baixa e exames pouco alterados.',
   ],
+  evidence:
+    'Kocher et al. (J Bone Joint Surg Am 1999), em 282 crianças com quadril irritável: quatro preditores levam a probabilidade de artrite séptica de menos de 0,2% a 99,6%. Na validação do próprio grupo (2004) as probabilidades caíram, e Caird et al. (2006) acrescentaram a PCR acima de 20 mg/L como quinto critério, o preditor isolado mais forte.',
   references: [
     'Kocher MS et al. Differentiating between septic arthritis and transient synovitis of the hip in children. J Bone Joint Surg Am. 1999;81(12):1662-70.',
     'Kocher MS et al. Validation of a clinical prediction rule for the differentiation between septic arthritis and transient synovitis of the hip in children. J Bone Joint Surg Am. 2004;86(8):1629-35.',
+    'Caird MS et al. Factors distinguishing septic arthritis from transient synovitis of the hip in children. J Bone Joint Surg Am. 2006;88(6):1251-7.',
   ],
   cite: 'Kocher et al., 1999',
   example: {
@@ -255,6 +263,8 @@ export const mirels: Score = {
   purpose: 'Estima o risco de fratura patológica em lesões metastáticas de ossos longos e orienta a fixação profilática.',
   applicability: ['Metástases em ossos longos.'],
   limitations: ['Sensível, mas pouco específico: tende a indicar fixação em excesso.', 'Não se aplica à coluna nem a tumores ósseos primários.'],
+  evidence:
+    'Escore de Mirels (Clin Orthop Relat Res 1989), derivado de 78 lesões metastáticas de ossos longos: soma sítio, dor, tipo de lesão e tamanho. Até 7, observação; 8, julgamento clínico; 9 ou mais, fixação profilática, com sensibilidade de 91% e especificidade de 35% no estudo original.',
   references: [
     'Mirels H. Metastatic disease in long bones: a proposed scoring system for diagnosing impending pathologic fractures. Clin Orthop Relat Res. 1989;(249):256-64.',
   ],

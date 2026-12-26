@@ -199,3 +199,11 @@ describe('casos clínicos de exemplo', () => {
     expect(s.evaluate(a).headline).toBe(s.example.expected);
   });
 });
+
+describe('base científica', () => {
+  it.each(SCORES.map((s) => [s.id, s] as const))('%s: tem base científica e referências', (_id, s) => {
+    expect(s.evidence.length).toBeGreaterThan(80);
+    expect(s.references.length).toBeGreaterThan(0);
+    expect(s.cite).toMatch(/\d{4}/);
+  });
+});

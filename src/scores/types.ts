@@ -70,6 +70,8 @@ export interface Score {
   /** Em quem a regra foi validada / quando não usar. */
   applicability: string[];
   limitations: string[];
+  /** Base científica do escore, em uma frase, exibida junto do resultado. */
+  evidence: string;
   references: string[];
   /** Citação curta para a nota do prontuário (ex.: "Johansen et al., 1990"). */
   cite: string;

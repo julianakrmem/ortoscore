@@ -42,6 +42,8 @@ export const ottawaAnkle: Score = {
     'Não usar em intoxicação, politrauma, alteração de sensibilidade ou lesão que dificulte o exame.',
   ],
   limitations: ['Sensibilidade próxima de 98%, especificidade baixa (~30–40%): serve para descartar, não para confirmar fratura.'],
+  evidence:
+    'Derivada por Stiell et al. (JAMA 1994) e confirmada na revisão sistemática de Bachmann et al. (BMJ 2003, 27 estudos): sensibilidade próxima de 98% para fratura, com especificidade baixa. É regra para descartar: negativa, dispensa a radiografia; positiva, não confirma fratura.',
   references: [
     'Stiell IG et al. Implementation of the Ottawa ankle rules. JAMA. 1994;271(11):827-32.',
     'Bachmann LM et al. Accuracy of Ottawa ankle rules to exclude fractures: systematic review. BMJ. 2003;326:417.',
@@ -113,6 +115,8 @@ export const ottawaKnee: Score = {
     'Não usar em intoxicação, politrauma, alteração de sensibilidade, gestantes ou reavaliação de lesão já estudada.',
   ],
   limitations: ['Sensibilidade ~98–99%; especificidade ~45–50%.'],
+  evidence:
+    'Derivada e implementada por Stiell et al. (JAMA 1997) e revisada por Bachmann et al. (Ann Intern Med 2004): sensibilidade de 98 a 99% para fratura do joelho, com especificidade em torno de 45 a 50%. Reduz radiografias sem perder fraturas clinicamente importantes.',
   references: [
     'Stiell IG et al. Implementation of the Ottawa Knee Rule for the use of radiography in acute knee injuries. JAMA. 1997;278(23):2075-9.',
     'Bachmann LM et al. The accuracy of the Ottawa knee rule: systematic review. Ann Intern Med. 2004;140(2):121-4.',
@@ -201,6 +205,8 @@ export const canadianCSpine: Score = {
     'Mais sensível e específica que o NEXUS no estudo comparativo de 2003, mas mais longa de aplicar.',
     'Se a imagem for indicada, a tomografia é hoje o exame de escolha na maioria dos protocolos.',
   ],
+  evidence:
+    'Derivada por Stiell et al. (JAMA 2001) em 8.924 pacientes alertas e estáveis, com sensibilidade de 100% para lesão cervical clinicamente importante, e validada depois em mais de 11 mil pacientes. É mais sensível e mais específica que o NEXUS, ao custo de ser mais complexa.',
   references: [
     'Stiell IG et al. The Canadian C-spine rule for radiography in alert and stable trauma patients. JAMA. 2001;286(15):1841-8.',
     'Stiell IG et al. The Canadian C-spine rule versus the NEXUS low-risk criteria. N Engl J Med. 2003;349:2510-8.',
@@ -282,6 +288,8 @@ export const nexus: Score = {
     'Sensibilidade ~99% no estudo original, mas menor em idosos (≥ 65 anos): use com cautela nessa faixa.',
     'Poucas crianças pequenas no estudo de validação.',
   ],
+  evidence:
+    'Estudo NEXUS (Hoffman et al., N Engl J Med 2000), com 34.069 pacientes: os cinco critérios juntos tiveram sensibilidade de 99% para lesão cervical, perdendo 8 lesões, 2 delas clinicamente importantes. Simples de aplicar, mas menos específico que a Canadian C-Spine Rule.',
   references: [
     'Hoffman JR et al. Validity of a set of clinical criteria to rule out injury to the cervical spine in patients with blunt trauma. N Engl J Med. 2000;343:94-9.',
   ],

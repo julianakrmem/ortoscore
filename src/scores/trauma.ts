@@ -65,6 +65,8 @@ export const mess: Score = {
     'Desenvolvido em amostra pequena e retrospectiva; estudos prospectivos (LEAP) mostraram baixa sensibilidade.',
     'Nunca deve decidir amputação isoladamente: é um apoio à discussão da equipe e com o paciente.',
   ],
+  evidence:
+    'Johansen et al. (J Trauma 1990): nas coortes original e de validação, MESS de 7 ou mais previu amputação com 100% de acerto. Estudos posteriores, como o LEAP, com 556 lesões, acharam sensibilidade de 78% e especificidade de 70% nesse corte. Apoia a decisão, nunca decide sozinho.',
   references: [
     'Johansen K et al. Objective criteria accurately predict amputation following lower extremity trauma. J Trauma. 1990;30(5):568-72.',
     'Bosse MJ et al. A prospective evaluation of the clinical utility of the lower-extremity injury-severity scores (LEAP). J Bone Joint Surg Am. 2001;83(1):3-14.',
@@ -213,6 +215,8 @@ export const gustilo: Score = {
     'A classificação definitiva é feita no centro cirúrgico, após o desbridamento.',
     'Concordância interobservador apenas moderada.',
   ],
+  evidence:
+    'Classificação de Gustilo e Anderson (1976), ampliada por Gustilo, Mendoza e Williams (1984), que dividiu o tipo III em IIIA, IIIB e IIIC. A concordância entre observadores é moderada, e a classificação definitiva é a do centro cirúrgico, após o desbridamento.',
   references: [
     'Gustilo RB, Anderson JT. Prevention of infection in the treatment of 1025 open fractures of long bones. J Bone Joint Surg Am. 1976;58(4):453-8.',
     'Gustilo RB, Mendoza RM, Williams DN. Problems in the management of type III open fractures. J Trauma. 1984;24(8):742-6.',
