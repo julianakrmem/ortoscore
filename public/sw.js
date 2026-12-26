@@ -1,5 +1,5 @@
 // Service worker mínimo: guarda o app em cache para funcionar offline.
-const CACHE = 'ortoscore-v1';
+const CACHE = 'ortoscore-v2';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html'])));
