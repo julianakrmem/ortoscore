@@ -30,10 +30,11 @@ Escores ortopédicos e de trauma com perguntas guiadas. Você responde como fari
 - **Cálculo explicado.** Cada resultado mostra de onde veio (ex.: "MESS 9: esqueleto 3 + isquemia 4, dobrada por > 6 h + choque 1 + idade 1").
 - **Régua de pontuação** com os limiares do estudo original (MESS, Mirels, Kocher).
 - **Conduta sugerida pela literatura**, incluindo a antibioticoprofilaxia por tipo de fratura exposta.
-- **Quando usar e limitações** de cada escore, com as referências completas.
+- **Base científica de cada escore**, em uma frase com o estudo que o derivou, a sensibilidade e o que mudou nas validações, junto de quando usar, limitações e referências completas.
+- **Favoritos e recentes:** estrela nos escores mais usados e atalhos para os últimos abertos, guardados só no aparelho.
 - **Copiar para a evolução:** gera o texto para colar no prontuário.
-- **Temas claro, escuro e alto contraste.**
-- **PWA:** pode ser instalado no celular e funciona offline.
+- **Temas claro, escuro e alto contraste** (o claro é o padrão; a escolha fica salva no navegador).
+- **PWA:** pode ser instalado no celular (ícones para Android e iPhone) e funciona offline; quando sai uma versão nova, a página se atualiza sozinha.
 - Endereço próprio para cada escore (ex.: `#mess`), para compartilhar; o botão voltar do navegador funciona.
 - **Acessível:** navegação completa pelo teclado com foco visível, rótulos para leitores de tela e respeito à preferência por menos animação.
 - **Privacidade:** as respostas ficam só na memória da aba; nada é salvo nem enviado.
@@ -63,7 +64,7 @@ src/theme.ts            ← temas
 npm test
 ```
 
-77 testes conferem cada escore contra os critérios publicados, por exemplo:
+91 testes conferem cada escore contra os critérios publicados, por exemplo:
 
 - todos os tipos de Salter-Harris, Garden e Gustilo-Anderson (incluindo casos limítrofes, como ferida pequena com alta energia → III);
 - a regra de duplicar a isquemia no MESS só quando há isquemia, e o máximo teórico de 14 pontos;
